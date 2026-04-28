@@ -1,0 +1,233 @@
+Parameter;  Beschreibung; CDC-Open-data-Verzeichnis
+RS; tgl. Niederschlagshoehe Messnetz 6; observations_germany/climate/daily/more_precip/
+RSF; Kennung fuer die Art RS (24-stdg.) Messnetz 6; observations_germany/climate/daily/more_precip/
+SH_TAG; Schneehoehe Tageswert; observations_germany/climate/daily/more_precip/
+NSH_TAG; Neuschneehoehe Tageswert; observations_germany/climate/daily/more_precip/
+TMK; Tagesmittel der Temperatur; observations_germany/climate/daily/kl/
+TXK; Tagesmaximum der Lufttemperatur in 2m Hoehe; observations_germany/climate/daily/kl/
+TNK; Tagesminimum der Lufttemperatur in 2m Hoehe; observations_germany/climate/daily/kl/
+TGK; Minimum der Lufttemperatur am Erdboden in 5cm Hoehe; observations_germany/climate/daily/kl/
+PM; Tagesmittel des Luftdrucks; observations_germany/climate/daily/kl/
+FM; Tagesmittel der Windgeschwindigkeit m/s  Messnetz 3; observations_germany/climate/daily/kl/
+FX; Maximum der Windspitze Messnetz 3; observations_germany/climate/daily/kl/
+UPM; Tagesmittel der Relativen Feuchte; observations_germany/climate/daily/kl/
+VPM; Tagesmittel des Dampfdruckes; observations_germany/climate/daily/kl/
+NM; Tagesmittel des Bedeckungsgrades; observations_germany/climate/daily/kl/
+SDK; Sonnenscheindauer Tagessumme; observations_germany/climate/daily/kl/
+RSK; tgl. Niederschlagshoehe; observations_germany/climate/daily/kl/
+RSKF; tgl. Niederschlagsform (=Niederschlagshoehe_ind); observations_germany/climate/daily/kl/
+SHK_TAG; Schneehoehe Tageswert; observations_germany/climate/daily/kl/
+V_TE002M; Erdbodentemperatur in 2 cm Tiefe; observations_germany/climate/daily/soil_temperature/
+V_TE005M; Erdbodentemperatur in 5 cm Tiefe; observations_germany/climate/daily/soil_temperature/
+V_TE010M; Erdbodentemperatur in 10 cm Tiefe; observations_germany/climate/daily/soil_temperature/
+V_TE020M; Erdbodentemperatur in 20 cm Tiefe; observations_germany/climate/daily/soil_temperature/
+V_TE050M; Erdbodentemperatur in 50 cm Tiefe; observations_germany/climate/daily/soil_temperature/
+ASH_6; Hoehe ausgestochener Schnee; observations_germany/climate/daily/water_equiv/
+WAAS_6; Wasseraequivalent Schnee; observations_germany/climate/daily/water_equiv/
+WASH_6; Wasseraequivalent Gesamtschneehoehe; observations_germany/climate/daily/water_equiv/
+SH_TAG; Schneehoehe Tageswert; observations_germany/climate/daily/water_equiv/
+NEBEL; Wetterereignis: Nebel im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+STURM_6; Wetterereignis: Sturm>=6 Bft  im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+GEWITTER; Wetterereignis: Gewitter im Verlauf des Tages; observations_germany/climate/daily/weather_phenomena/
+STURM_8; Wetterereignis: Sturm>=8 Bft  im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+TAU; Wetterereignis: Tau im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+GLATTEIS; Wetterereignis: Glatteis im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+REIF; Wetterereignis: Reif im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+HAGEL; Wetterereignis: Hagel im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+GRAUPEL; Wetterereignis: Graupel im Verlauf desTages; observations_germany/climate/daily/weather_phenomena/
+RR_GEWITTER; Wetterereignis_RR: Gewitter im Verlauf des Tages; observations_germany/climate/daily/more_weather_phenomena/
+RR_HAGEL; Wetterereignis_RR: Hagel im Verlauf des Tages; observations_germany/climate/daily/more_weather_phenomena/
+RR_GRAUPEL; Wetterereignis_RR: Graupel im Verlauf des Tages; observations_germany/climate/daily/more_weather_phenomena/
+RR_NEBEL; Wetterereignis_RR: Nebel im Verlauf des Tages; observations_germany/climate/daily/more_weather_phenomena/
+PP_TER; Terminwerte des Luftdrucks in Stationshoehe; observations_germany/climate/subdaily/pressure/
+TT_TER; Terminwerte der Lufttemperatur; observations_germany/climate/subdaily/air_temperature/
+RF_TER; Terminwerte der relativen Feuchte; observations_germany/climate/subdaily/air_temperature/
+RF_TER; Terminwerte der relativen Feuchte; observations_germany/climate/subdaily/moisture/
+TF_TER; Terminwerte der Feuchttemperatur; observations_germany/climate/subdaily/moisture/
+E_TF_TER; Eisansatz bei der Messung der Feuchttemperatur; observations_germany/climate/subdaily/moisture/
+VP_TER; Terminwerte des Dampfdruckes; observations_germany/climate/subdaily/moisture/
+VK_TER; Terminwerte Sichtweite; observations_germany/climate/subdaily/visibility/
+FK_TER; Terminwerte der Windstaerke; observations_germany/climate/subdaily/wind/
+DK_TER; Terminwerte der Windrichtung (32-teilige Windrose); observations_germany/climate/subdaily/wind/
+N_TER; Terminwerte Bedeckungsgrad; observations_germany/climate/subdaily/cloudiness/
+CD_TER; Terminwerte Wolkendichte; observations_germany/climate/subdaily/cloudiness/
+EK_TER; Terminwerte des Erdbodenzustand; observations_germany/climate/subdaily/soil/
+FX_911_3; hoechste Windspitze der letzten 3 Stunden  (>12,5 m/s); observations_germany/climate/subdaily/extreme_wind/
+FX_911_6; hoechste Windspitze der letzten 6 Stunden  (>12,5 m/s); observations_germany/climate/subdaily/extreme_wind/
+TT_TU; Lufttemperatur; observations_germany/climate/hourly/air_temperature/
+RF_TU; relative Feuchte; observations_germany/climate/hourly/air_temperature/
+V_N; Bedeckungsgrad aller Wolken; observations_germany/climate/hourly/cloudiness/
+V_N_I; Index foer Messinstrument/Personenbeobachtung; observations_germany/climate/hourly/cloudiness/
+SD_SO; stdl. Sonnenscheindauer; observations_germany/climate/hourly/sun/
+F; Windgeschwindigkeit Messnetz 3; observations_germany/climate/hourly/wind/
+D; Windrichtung Messnetz 3; observations_germany/climate/hourly/wind/
+V_TE002; Temperatur im Erdboden in 2 cm Tiefe; observations_germany/climate/hourly/soil_temperature/
+V_TE005; Temperatur im Erdboden in 5 cm Tiefe; observations_germany/climate/hourly/soil_temperature/
+V_TE010; Temperatur im Erdboden in 10 cm Tiefe; observations_germany/climate/hourly/soil_temperature/
+V_TE020; Temperatur im Erdboden in 20 cm Tiefe; observations_germany/climate/hourly/soil_temperature/
+V_TE050; Temperatur im Erdboden in 50 cm Tiefe; observations_germany/climate/hourly/soil_temperature/
+V_TE100; Temperatur im Erdboden in 1 m Tiefe; observations_germany/climate/hourly/soil_temperature/
+P0; Luftdruck in Stationshoehe; observations_germany/climate/hourly/pressure/
+P; auf NN reduzierter Luftdruck; observations_germany/climate/hourly/pressure/
+R1; stdl. Niederschlagshoehe; observations_germany/climate/hourly/precipitation/
+RS_IND; Indikator Niederschlag ja/nein; observations_germany/climate/hourly/precipitation/
+WRTR; stdl. Niederschlagsform (=Niederschlagshoehe_ind); observations_germany/climate/hourly/precipitation/
+V_VV; Sichtweite; observations_germany/climate/hourly/visibility/
+V_VV_I; Index foer Messinstrument/Personenbeobachtung; observations_germany/climate/hourly/visibility/
+V_N; Bedeckungsgrad aller Wolken; observations_germany/climate/hourly/cloud_type/
+V_N_I; Index foer Messinstrument/Personenbeobachtung; observations_germany/climate/hourly/cloud_type/
+V_S1_NS; Bedeckungsgrad in der ersten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S1_CS; Wolkengattung in der ersten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S1_CSA; Wolkengattung Abkuerzung  in der ersten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S1_HHS; Wolkenhoehe in der ersten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S2_NS; Bedeckungsgrad in der zweiten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S2_CS; Wolkengattung in der zweiten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S2_CSA; Wolkengattung Abkuerzung in der zweiten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S2_HHS; Wolkenhoehe in der zweiten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S3_NS; Bedeckungsgrad in der dritten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S3_CS; Wolkengattung in der dritten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S3_CSA; Wolkengattung Abkuerzung in der dritten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S3_HHS; Wolkenhoehe in der dritten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S4_NS; Bedeckungsgrad in der vierten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S4_CS; Wolkengattung in der vierten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S4_CSA; Wolkengattung Abkuerzung in der vierten Schicht; observations_germany/climate/hourly/cloud_type/
+V_S4_HHS; Wolkenhoehe in der vierten Schicht; observations_germany/climate/hourly/cloud_type/
+FF; 10-Min-Mittel der Windgeschwindigkeit; observations_germany/climate/hourly/wind_synop/
+DD; Windrichtung uml.,windstill DD=00; observations_germany/climate/hourly/wind_synop/
+TT; Temperatur der Luft in 2m Hoehe; observations_germany/climate/hourly/dew_point/
+TD; Taupunktstemperatur; observations_germany/climate/hourly/dew_point/
+FX_911; hoechste Windspitze der letzten Stunde; observations_germany/climate/hourly/extreme_wind/
+WW; stoendliches beobachtetes Wetter; observations_germany/climate/hourly/weather_phenomena/
+WW_Text; stoendliches beobachtetes Wetter in Textform; observations_germany/climate/hourly/weather_phenomena/
+TT_STD; Lufttemperatur in 2m Hoehe; observations_germany/climate/hourly/moisture/
+RF_STD; Stundenwerte der Relativen Feuchte; observations_germany/climate/hourly/moisture/
+TD_STD; Taupunkttemperatur in 2m Hoehe; observations_germany/climate/hourly/moisture/
+TF_STD; berechnete Stundenwerte der Feuchttemperatur; observations_germany/climate/hourly/moisture/
+P_STD; Stundenwerte Luftdruck; observations_germany/climate/hourly/moisture/
+VP_STD; berechnete Stundenwerte des Dampfdruckes; observations_germany/climate/hourly/moisture/
+ABSF_STD; berechnete Stundenwerte der absoluten Feuchte; observations_germany/climate/hourly/moisture/
+MO_RR; Monatssumme der Niederschlagshoehe; observations_germany/climate/monthly/kl/
+MO_FK; Monatsmittel der Windstoerke in Bft; observations_germany/climate/monthly/kl/
+MO_TT; Monatsmittel der Lufttemperatur in 2m Hoehe; observations_germany/climate/monthly/kl/
+MO_TX; Monatsmittel des Lufttemperatur Maximums; observations_germany/climate/monthly/kl/
+MX_TX; Absolutes Maximum  der Lufttemperatur in 2m Hoehe; observations_germany/climate/monthly/kl/
+MX_TN; Absolutes Minimum der Lufttemperatur in 2m Hoehe; observations_germany/climate/monthly/kl/
+MX_FX; Absolutes Maximum der Windmaxspitze; observations_germany/climate/monthly/kl/
+MX_RS; Maximale Niederschlagshoehe des Monats; observations_germany/climate/monthly/kl/
+MO_TN; Monatsmittel des Lufttemperatur Minimums; observations_germany/climate/monthly/kl/
+MO_N; Monatsmittel des Bedeckunsgrades; observations_germany/climate/monthly/kl/
+MO_SD_S; Monatssumme der Sonnenscheindauer; observations_germany/climate/monthly/kl/
+MO_RR; Monatssumme der Niederschlagshoehe; observations_germany/climate/monthly/more_precip/
+MO_SH_S; Monatssumme der Schneehoehe; observations_germany/climate/monthly/more_precip/
+MO_NSH; Monatssumme der Neuschneehoehe; observations_germany/climate/monthly/more_precip/
+MX_RS; Maximale Niederschlagshoehe des Monats; observations_germany/climate/monthly/more_precip/
+MO_GEWITTER; Anzahl der Tage mit Gewitter im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_GRAUPEL; Anzahl der Tage mit GRAUPEL im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_GLATTEIS; Anzahl der Tage mit GLATTEIS im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_STURM_8; Anzahl der Tage mit STURM>Bft8  im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_STURM_6; Anzahl der Tage mit STURM >Bft6 im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_NEBEL; Anzahl der Tage mit Nebel im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_HAGEL; Anzahl der Tage mit Hagel im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_TAU; Anzahl der Tage mit Tau im Monat; observations_germany/climate/monthly/weather_phenomena/
+MO_EISTAGE; Anzahl der Eistage im Monat; observations_germany/climate/monthly/climate_indices/kl/
+MO_FROSTTAGE; Anzahl der Frostage im Monat; observations_germany/climate/monthly/climate_indices/kl/
+MO_SOMMERTAGE; Anzahl der Sommertage im Monat; observations_germany/climate/monthly/climate_indices/kl/
+MO_HEISSE_TAGE; Anzahl der Heisse Tage/Tropentage im Monat; observations_germany/climate/monthly/climate_indices/kl/
+MO_TROPENNAECHTE; Anzahl der Tropennaechte im Monat; observations_germany/climate/monthly/climate_indices/kl/
+MO_RR_GE_0_1_MM; Anzahl des Niederschlags groesser gleich 0.1 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_RR_GE_1_0_MM; Anzahl des Niederschlags groesser gleich 1.0 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_RR_GE_2_5_MM; Anzahl des Niederschlags groesser gleich 2.5 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_RR_GE_5_0_MM; Anzahl des Niederschlags groesser gleich 5.0 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_RR_GE_10_0_MM; Anzahl des Niederschlags groesser gleich 10.0 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_RR_GE_20_0_MM; Anzahl des Niederschlags groesser gleich 20.0 mm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_SH_GE_5_0_CM; Anzahl der Schneehoehe groesser gleich 5.0 cm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+MO_SH_GE_1_0_CM; Anzahl der Schneehoehe groesser gleich 1.0 cm im Monat; observations_germany/climate/monthly/climate_indices/precip/
+JA_NEBEL; Anzahl der Tage mit Nebel im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_STURM_6; Anzahl der Tage mit STURM>Bft6  im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_GEWITTER; Anzahl der Tage mit Gewitter im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_STURM_8; Anzahl der Tage mit STURM>Bft8  im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_TAU; Anzahl der Tage mit Tau im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_GLATTEIS; Anzahl der Tage mit GLATTEIS im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_HAGEL; Anzahl der Tage mit Hagel im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_GRAUPEL; Anzahl der Tage mit GRAUPEL im Jahr; observations_germany/climate/annual/weather_phenomena/
+JA_RR; Jahressumme der Niederschlagshoehe; observations_germany/climate/annual/kl/
+JA_FK; Jahresmittel der Windstaerke; observations_germany/climate/annual/kl/
+JA_TT; Jahresmittel der Lufttemperatur; observations_germany/climate/annual/kl/
+JA_TX; Jahresmittel der Lufttemperatur Maximum; observations_germany/climate/annual/kl/
+JA_TN; Jahresmittel des Lufttemperatur Minimums; observations_germany/climate/annual/kl/
+JA_N; Jahresmittel des Bedeckungsgrades; observations_germany/climate/annual/kl/
+JA_MX_TX; Absolutes Maximum  der Lufttemperatur in 2m Hoehe (Jahr); observations_germany/climate/annual/kl/
+JA_MX_TN; Absolutes Minimum der Lufttemperatur in 2m Hoehe (Jahr); observations_germany/climate/annual/kl/
+JA_MX_FX; Absolutes Maximum der Windmaxspitze; observations_germany/climate/annual/kl/
+JA_MX_RS; Maximale Niederschlagshoehe des Jahres; observations_germany/climate/annual/kl/
+JA_SD_S; Jahressumme der Sonnenscheindauer; observations_germany/climate/annual/kl/
+JA_RR; Jahressumme der Niederschlagshoehe; observations_germany/climate/annual/more_precip/
+JA_SH_S; Jahressumme der Schneehoehe; observations_germany/climate/annual/more_precip/
+JA_NSH; Jahressumme der Neuschneehoehe; observations_germany/climate/annual/more_precip/
+JA_MX_RS; Maximale Niederschlagshoehe des Jahres; observations_germany/climate/annual/more_precip/
+JA_EISTAGE; Anzahl der Eistage im Jahr; observations_germany/climate/annual/climate_indices/kl/
+JA_FROSTTAGE; Anzahl der Frostage im Jahr; observations_germany/climate/annual/climate_indices/kl/
+JA_SOMMERTAGE; Anzahl der Sommertage im Jahr; observations_germany/climate/annual/climate_indices/kl/
+JA_HEISSE_TAGE; Anzahl der Heisse Tage/Tropentage im Jahr; observations_germany/climate/annual/climate_indices/kl/
+JA_TROPENNAECHTE; Anzahl der Tropennaechte im Jahr; observations_germany/climate/annual/climate_indices/kl/
+JA_RR_GE_0_1_MM; Anzahl des Niederschlags groesser gleich 0.1 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_RR_GE_1_0_MM; Anzahl des Niederschlags groesser gleich 1.0 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_RR_GE_2_5_MM; Anzahl des Niederschlags groesser gleich 2.5 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_RR_GE_5_0_MM; Anzahl des Niederschlags groesser gleich 5.0 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_RR_GE_10_0_MM; Anzahl des Niederschlags groesser gleich 10.0 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_RR_GE_20_0_MM; Anzahl des Niederschlags groesser gleich 20.0 mm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_SH_GE_5_0_CM; Anzahl der Schneehoehe groesser gleich 5.0 cm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+JA_SH_GE_1_0_CM; Anzahl der Schneehoehe groesser gleich 1.0 cm im Jahr; observations_germany/climate/annual/climate_indices/precip/
+TT_10; momentane Lufttemperatur in 2m Hoehe; observations_germany/climate/10_minutes/air_temperature/
+RF_10; relative Feucht in 2m Hoehe; observations_germany/climate/10_minutes/air_temperature/
+TD_10; Taupunkttemperatur in 2m Hoehe; observations_germany/climate/10_minutes/air_temperature/
+PP_10; Luftdruck in Stationshoehe der voran. 10 min; observations_germany/climate/10_minutes/air_temperature/
+TM5_10; Momentane Temperatur in 5 cm Hoehe 10min; observations_germany/climate/10_minutes/air_temperature/
+FF_10; Windgeschwindigkeitsmittel der voran. 10min; observations_germany/climate/10_minutes/wind/
+DD_10; Windrichtungsmittel der voran. 10min; observations_germany/climate/10_minutes/wind/
+SD_10; Sonnenscheindauer 10min; observations_germany/climate/10_minutes/solar/
+GS_10; Globalstrahlung 10min; observations_germany/climate/10_minutes/solar/
+DS_10; diffuse Himmelstrahlung 10min; observations_germany/climate/10_minutes/solar/
+LS_10; Langwellige Strahlung 10min; observations_germany/climate/10_minutes/solar/
+TX_10; Hoechsttemperaur 10min; observations_germany/climate/10_minutes/extreme_temperature/
+TN_10; Tiefsttemperaur 10min; observations_germany/climate/10_minutes/extreme_temperature/
+TX5_10; Hoechsttemperatur in 5 cm Hoehe 10min; observations_germany/climate/10_minutes/extreme_temperature/
+TN5_10; Tiefsttemperatur in 5 cm Hoehe 10min; observations_germany/climate/10_minutes/extreme_temperature/
+RWS_10; Summe der Niederschlagsh. der vorangeg.10Min; observations_germany/climate/10_minutes/precipitation/
+RWS_IND_10; Niederschlagsindikator  10min; observations_germany/climate/10_minutes/precipitation/
+RWS_DAU_10; Niederschlagsdauer 10min; observations_germany/climate/10_minutes/precipitation/
+FX_10; Maximum der Windgeschwindigkeit der voran. 10min; observations_germany/climate/10_minutes/extreme_wind/
+DX_10; Windrichtung Maxwind der voran. 10min; observations_germany/climate/10_minutes/extreme_wind/
+FMX_10; Maximaler 10-min-Mittelwert der Windgeschw. der voran. 10min; observations_germany/climate/10_minutes/extreme_wind/
+FNX_10; Minimum der Windgeschwindigkeit der voran. 10min; observations_germany/climate/10_minutes/extreme_wind/
+FF_10; Windgeschwindigkeitsmittel der voran. 10min; observations_germany/climate/10_minutes/wind_test/
+DD_10; Windrichtungsmittel der voran. 10min; observations_germany/climate/10_minutes/wind_test/
+SLA_10; Standardabweichung Windgeschw.-lateral-; observations_germany/climate/10_minutes/wind_test/
+SLO_10; Standardabweichung Windgeschw.-longitudinal-; observations_germany/climate/10_minutes/wind_test/
+RS_01; Niederschlagshoehe 1min; observations_germany/climate/1_minute/precipitation/
+RS_IND_01; Niederschlagsindikator 1min; observations_germany/climate/1_minute/precipitation/
+RS_05; Niederschlagshoehe 5min; observations_germany/climate/5_minutes/precipitation/
+RS_IND_05; Niederschlagsindikator 5min; observations_germany/climate/5_minutes/precipitation/
+RS_COUNT_05; Anzahl Niederschlagshoehe 5min; observations_germany/climate/5_minutes/precipitation/
+AE_P;Luftdruck;observations_germany/radiosondes/low_resolution/
+AE_GPM;Geopotentielle Hoehe;observations_germany/radiosondes/low_resolution/
+AE_TT;Lufttemperatur;observations_germany/radiosondes/low_resolution/
+AE_TD;Taupunkttemperatur;observations_germany/radiosondes/low_resolution/
+AE_DD;Windrichtung;observations_germany/radiosondes/low_resolution/
+AE_FF;Windgeschwindigkeit;observations_germany/radiosondes/low_resolution/
+AE_RF;Relative Feuchte;observations_germany/radiosondes/low_resolution/
+IND_BO;Indikator Bodenwert;observations_germany/radiosondes/low_resolution/
+IND_MPT;Markanter Punkt Lufttemperatur;observations_germany/radiosondes/low_resolution/
+IND_MPW;Markanter Punkt Wind;observations_germany/radiosondes/low_resolution/
+IND_TROP;Tropopause;observations_germany/radiosondes/low_resolution/
+IND_MAXW;Maxwind;observations_germany/radiosondes/low_resolution/
+IND_INTER;interpolierte Werte der Druckflaeche;observations_germany/radiosondes/low_resolution/
+AE_P;Luftdruck;observations_germany/radiosondes/high_resolution/
+AE_GPM;Geopotentielle Hoehe;observations_germany/radiosondes/high_resolution/
+AE_TT;Lufttemperatur;observations_germany/radiosondes/high_resolution/
+AE_TD;Taupunkttemperatur;observations_germany/radiosondes/high_resolution/
+AE_DD;Windrichtung;observations_germany/radiosondes/high_resolution/
+AE_FF;Windgeschwindigkeit;observations_germany/radiosondes/high_resolution/
+AE_RF;Relative Feuchte;observations_germany/radiosondes/high_resolution/
+AE_GB_POS;Position des Ballons geograph. Breite;observations_germany/radiosondes/high_resolution/
+AE_GL_POS;Position des Ballons geograph. Laenge;observations_germany/radiosondes/high_resolution/
